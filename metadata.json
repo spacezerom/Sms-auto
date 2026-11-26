@@ -1,0 +1,6 @@
+{
+  "name": "PulseText",
+  "description": "Scheduled text message planner with exact time-of-day, day/month/year menus, SS:MM:HH:DD:MM:YY repeat intervals, contact picking, and a task dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
